@@ -1,1 +1,1 @@
-Nina Vens | 500853734 | Information Design Tech Track
+<p align="center">Nina Vens | 500853734 | Information Design Tech Track</p>
