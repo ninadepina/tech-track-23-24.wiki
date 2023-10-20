@@ -1,0 +1,10 @@
+* [🏠Home](Home)
+* [Installation](<Installation>)
+
+## Week process
+
+* [Week 1](<Week 1>)
+
+## Lectures
+
+## Research
