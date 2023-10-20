@@ -1,10 +1,12 @@
-* [🏠Home](Home)
+# Ninadepina's Wiki
+
+* [Home](Home)
 * [Installation](<Installation>)
 
-## Week process
+## 📝 Week process
 
 * [Week 1](<Week 1>)
 
-## Lectures
+## 👩🏽‍🏫 Lectures
 
-## Research
+## 🕵🏻‍♂️ Research
