@@ -9,4 +9,4 @@
 
 ## 👩🏽‍🏫 Lectures
 
-## 🕵🏻‍♂️ Research
+## 🔍 Research
