@@ -4,7 +4,7 @@ In this class, we completed a brief survey with the goal of demonstrating how me
 
 ## Exercises
 
-To reimmerse ourselves in the world of coding, we kicked off the week with some coding exercises. These exercises involved cleaning up, converting, and ultimately displaying datasets. It began fairly simply, such as changing data types (str → number). 
+To reimmerse ourselves in the world of coding, we kicked off the week with some coding exercises. These exercises involved cleaning up, converting, and ultimately displaying datasets. It began fairly simply, such as changing data types (`str` → `Number`). 
 
 ```js
 let data = [1, 2, '3', '4', 5];
@@ -36,7 +36,7 @@ convertArrayStringsToCapitalized();
 
 Later in the week, we did some other assignments. The goal of these exercises was to understand the basics of data cleaning using .map(), .filter(), .reduce() and forEach() loops.
 
-I managed to go through these exercises quite quickly, mainly because I already have some experience in using these functions. All of the completed assignments can be found (here)[https://github.com/ninadepina/tech-track-23-24/tree/main/week-1].
+I managed to go through these exercises quite quickly, mainly because I already have some experience in using these functions. All of the completed assignments can be found [here](https://github.com/ninadepina/tech-track-23-24/tree/main/week-1).
 
 ## Cleaning the survey
 
@@ -60,7 +60,6 @@ I also chose to make names and sentences start with an uppercase letter, the res
 <tr>
 <td>
 
-↑ Blank line!
 ```json
 json
 {
@@ -80,12 +79,10 @@ json
     "Tosti": "Diagonaal"
 }
 ```
-↓ Blank line!
 
 </td>
 <td>
 
-↑ Blank line!
 ```json
 json
 {
@@ -104,10 +101,9 @@ json
     "tosti": "diagonaal"
 }
 ```
-↓ Blank line!
 
 </td>
 </tr>
 </table>
 
-The code I've written for cleaning this survey can be found (here)[https://github.com/ninadepina/tech-track-23-24/blob/main/week-1/survey.js].
+The code I've written for cleaning this survey can be found [here](https://github.com/ninadepina/tech-track-23-24/blob/main/week-1/survey.js).
