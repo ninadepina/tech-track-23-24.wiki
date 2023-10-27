@@ -5,7 +5,4 @@ I had no idea where to start when looking for a possible subject/API, so I asked
 ChatGPT gave me some suggestions:
 
 * COVID-19 Data
-
-   API:
-
-   * API:
+ * API:
