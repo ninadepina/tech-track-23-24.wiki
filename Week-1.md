@@ -61,7 +61,6 @@ I also chose to make names and sentences start with an uppercase letter, the res
 <td>
 
 ```json
-json
 {
     "Timestamp": "10/16/2023 10:12:47",
     "Huisdier": "Hond",
@@ -84,7 +83,6 @@ json
 <td>
 
 ```json
-json
 {
     "timestamp (dd/mm/yyyy hh/mm/ss)": "16/10/2023 10:12:47",
     "huisdier": "hond",
