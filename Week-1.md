@@ -105,3 +105,7 @@ I also chose to make names and sentences start with an uppercase letter, the res
 </table>
 
 The code I've written for cleaning this survey can be found [here](https://github.com/ninadepina/tech-track-23-24/blob/main/week-1/survey.js).
+
+## Writing your own SVG
+
+This week we've also learned the basics of an SVG and how to write one of your own. We got a link to a random emoji generator and we were challenged to recreate this emoji as an SVG. I recreated the 8ball emoji. My effort can be found [here](https://codepen.io/ninadepina/full/wvNwPme).
