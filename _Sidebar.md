@@ -10,5 +10,7 @@
 
 ## 👩🏽‍🏫 Lectures
 
+* [SVG](<SVG>)
+
 ## 🔍 Research
 * [Possible APIs](<Possible-APIs>)
