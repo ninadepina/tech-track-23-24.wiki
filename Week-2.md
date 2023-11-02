@@ -1,6 +1,9 @@
 This week I started by setting up my project. I'm using node and sveltekit. I've worked with node a lot before, and have touched sveltekit briefly once (see [here](https://github.com/ninadepina/git-grimoire/)). My knowledge of the sveltekit basics made it very easy to set up this project.
 
-The rest of the week I played around with my API!
+The rest of the week I played around with my API and worked on showing the fetched data on a map using [Mapbox](https://github.com/ninadepina/tech-track-23-24/wiki/Mapbox). I first fetched city names from the api, then with those city names I fetched the corresponding coordinates. This data I put into a `.json` file so I could access it quicker, because the whole fetching process takes a minute (and the data doesn't change very often). Using Mapbox and d3 I displayed the data on a map.
+
+This week I also split up my code into components, mainly because it's easier to read this way and the code can be reused an infinite number
+of times without rewriting/copying the code.
 
 ## Exercises
 
