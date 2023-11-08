@@ -57,8 +57,9 @@ map.on('click', 'other-dots', async (e) => {
 
 When I got the functionality working, I also decided to change the styling (of displaying the fetched data) a bit. With changing it a bit, I mean I started with no styling so it probably change a lot.
 
-![](https://github.com/ninadepina/tech-track-23-24/assets/89778503/58e6e439-ee80-448a-b2e0-5c8266ec214e)
+![drawn sketch](https://github.com/ninadepina/tech-track-23-24/assets/89778503/58e6e439-ee80-448a-b2e0-5c8266ec214e)
 
-![flight_card](https://github.com/ninadepina/tech-track-23-24/assets/89778503/b954f308-ddeb-42ce-a362-66a222ce85f2)
+
+![figma sketch](https://github.com/ninadepina/tech-track-23-24/assets/89778503/b6853d5d-32b3-476b-8f4c-1eb3b5e0f98a)
 
 This week I also linked fetching coordinate data to my page. I previously fetched the data in my terminal once and kept it in a `json` file. Now, I still keep my data in that same `json` file, but the data gets refetched when a user joins the page AND the data in the file is older then a day (probably going to increase this timespan since the data won't change very often).
