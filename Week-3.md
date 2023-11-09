@@ -1,4 +1,4 @@
-Beginning of this week was mainly focussed on a problem I stumbled across. Since I'm new to sveltekit it took a little more time to fix than I'd liked to. The issue I had was that I wanted to fetch server-side on click of the user, but I didn't know how I could link my client-side and server-side, so that took a little while to find out. I ultimately fixed it by creating an additional route (`api/flights`) so that my client-side could make a fetch to that endpoint.
+Beginning of this week was mainly focussed on a problem I stumbled across. Since I'm new to sveltekit it took a little more time to fix than I'd liked to. The issue I had was that I wanted to fetch server-side on click of the user, but I didn't know how I could link my client-side and server-side, so that took a little while to find out. I ultimately fixed it by creating an additional route (`api/flights`) so that my client-side could make a fetch to that route.
 
 `api/flights/+server.js`
 ```js
@@ -31,7 +31,7 @@ export const GET = async (request) => {
 };
 ```
 
-In a different file I then can make a fetch to my just created endpoint:
+In a different file I then can make a fetch to my just created route:
 
 `renderMap.js`
 ```js
