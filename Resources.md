@@ -9,7 +9,6 @@
 
 - Vite: A fast build tool and development server for modern web applications.
 
-- 
 ## Framework(s)
 
 - Sveltekit
