@@ -1,17 +1,17 @@
 ## Libraries
 
-- D3.js: Data visualization library.
-- dotenv: Library for loading environment variables from a .env file.
-- Mapbox GL: Library for embedding interactive maps.
-- node-fetch: Library for making HTTP requests in Node.js, based on the Fetch API.
+- [D3.js](https://d3js.org/)
+- [dotenv](https://www.npmjs.com/package/dotenv)
+- [Mapbox GL](https://docs.mapbox.com/mapbox-gl-js/guides/)
+- [node-fetch](https://www.npmjs.com/package/node-fetch)
 
 ## Tool(s)
 
-- Vite: A fast build tool and development server for modern web applications.
+- [Vite](https://vitejs.dev/)
 
 ## Framework(s)
 
-- Sveltekit
+- [SvelteKit](https://kit.svelte.dev/)
 
 ## Datasets
 
