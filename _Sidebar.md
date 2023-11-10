@@ -2,11 +2,13 @@
 
 * [Home](Home)
 * [Installation](<Installation>)
+* [Resources](<Resources>)
 
 ## 📝 Week process
 
 * [Week 1](<Week 1>)
 * [Week 2](<Week 2>)
+* [Week 3](<Week 3>)
 
 ## 👩🏽‍🏫 Lectures
 
