@@ -20,5 +20,7 @@
 
 ## Tutorials/documentation
 
+- [Schiphol API docs](https://developer.schiphol.nl/apis/flight-api/overview?version=latest)
+- [Mapbox docs](https://docs.mapbox.com/)
 - [+page.server.js](https://youtu.be/EQy-AYhZIlE?si=6EFOyB9bV2A2cEpd)
 - [SvelteKit API routes](https://youtu.be/rsmLu5nmh4g?si=McK5_w65Pe4djaqp)
