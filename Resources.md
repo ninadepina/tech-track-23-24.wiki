@@ -17,6 +17,7 @@
 
 - [Schiphol API](https://www.schiphol.nl/en/developer-center/page/our-flight-api-explored/)
 - [airports-code@public](https://data.opendatasoft.com/explore/dataset/airports-code%40public/information/?location=7,52.0187,5.47668&basemap=jawg.streets)
+- [Schiphol Airport Flights](https://www.schipholairport.eu/flights.shtml)
 
 ## Tutorials/documentation
 
