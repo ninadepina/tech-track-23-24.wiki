@@ -4,6 +4,7 @@
 - [dotenv](https://www.npmjs.com/package/dotenv)
 - [Mapbox GL](https://docs.mapbox.com/mapbox-gl-js/guides/)
 - [node-fetch](https://www.npmjs.com/package/node-fetch)
+- [Puppeteer](https://pptr.dev/)
 
 ## Tool(s)
 
