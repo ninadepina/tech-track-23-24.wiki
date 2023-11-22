@@ -14,6 +14,7 @@
 ## 👩🏽‍🏫 Lectures
 
 * [SVG](<SVG>)
+* [Rijkswaterstaat](<Rijkswaterstaat>)
 
 ## 🔍 Research
 * [Possible APIs](<Possible-APIs>)
