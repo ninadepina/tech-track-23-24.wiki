@@ -13,7 +13,7 @@
 
 ## 👩🏽‍🏫 Lectures
 
-* [SVG by Vincent Vijn](<SVG>)
+* [SVG](<SVG>)
 * [Rijkswaterstaat](<Rijkswaterstaat>)
 
 ## 🔍 Research
