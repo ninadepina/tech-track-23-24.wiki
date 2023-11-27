@@ -19,6 +19,7 @@
 - [Schiphol API](https://www.schiphol.nl/en/developer-center/page/our-flight-api-explored/)
 - [airports-code@public](https://data.opendatasoft.com/explore/dataset/airports-code%40public/information/?location=7,52.0187,5.47668&basemap=jawg.streets)
 - [Schiphol Destinations](https://www.schiphol.nl/en/route-development/airport-facts/european-destinations/)
+- [Top 10 busiest airports in Europe 2022](https://centreforaviation.com/analysis/reports/airport-insights-report-top-10-european-airports-for-2022-and-2023-outlook-647563)
 
 ## Tutorials/documentation
 
