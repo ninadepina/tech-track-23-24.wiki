@@ -1,1 +1,1 @@
-This week I refactored and cleaned my code :)
+This week I didn't do a lot. I was a little stuck. Didn't really know what to add to my application, since I already did a lot in the past weeks. I did refactor and clean my code this week! :)
