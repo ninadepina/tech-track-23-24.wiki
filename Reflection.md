@@ -1,6 +1,7 @@
 In the last 6 weeks I have continuously worked on one application. Below I will reflect on what I would do differently if I were to do the project again, what I am proud of and what I would add if I had more time.
 
 ## What would I do differently?
+If I were to do the project again, I would spend a little more time planning/designing before coding. I normally just start building, when I have a small idea and when building it usually leads to bigger ideas. I knew I wanted to do something with a map, so I started building a map. I think if planned more before I started building the map, I would've had a better storyline.
 
 ## What am I proud of?
 I am proud of the amount of stuff I have learned in the past 6 weeks. I have become much better in SvelteKit. Although I faced many challenges while trying to use and explore SvelteKit, in the end, I overcame them all.
